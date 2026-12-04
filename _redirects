@@ -1,0 +1,3 @@
+# forteaza trailing slash consistent
+/blog/*/index.html  /blog/:splat/  301
+/index.html         /             301

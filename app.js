@@ -3,16 +3,11 @@
   "use strict";
   var WA = "https://wa.me/40773846052";
 
-  /* =====================================================================
-     CONFIGURARE TRIMITERE LEAD-URI PE EMAIL
-     ---------------------------------------------------------------------
-     1. Intra pe https://web3forms.com/  ->  "Create Access Key"
-     2. Introdu adresa: silaghiauto@yahoo.com  (acolo ajung lead-urile)
-     3. Confirma emailul primit de la Web3Forms
-     4. Copiaza cheia primita si pune-o mai jos, intre ghilimele.
-     Pana atunci, formularul deschide direct WhatsApp (ca acum).
-     Cheia NU este secreta - e publica prin design si legata de email.
-     ===================================================================== */
+  /* Trimitere lead-uri pe email prin Web3Forms (plan gratuit, 250/luna).
+     Formular: "Silaghi Auto - inscrieri site", cont dennis@neurotechagency.com.
+     Destinatar: dennis@neurotechagency.com; silaghiauto@yahoo.com se adauga
+     dupa ce Andrei confirma linkul de verificare primit de la Web3Forms.
+     Cheia e publica prin design (se vede in sursa paginii), nu e un secret. */
   var WEB3FORMS_KEY = "d13374c4-2ff2-4e8f-8e8b-58203b5627f4";
 
 

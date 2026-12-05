@@ -13,7 +13,7 @@
      Pana atunci, formularul deschide direct WhatsApp (ca acum).
      Cheia NU este secreta - e publica prin design si legata de email.
      ===================================================================== */
-  var WEB3FORMS_KEY = "";
+  var WEB3FORMS_KEY = "d13374c4-2ff2-4e8f-8e8b-58203b5627f4";
 
 
   /* ---------- sticky nav ---------- */

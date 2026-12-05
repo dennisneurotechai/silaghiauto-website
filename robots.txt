@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://silaghiauto.ro/sitemap.xml
+Sitemap: https://www.silaghiauto.ro/sitemap.xml

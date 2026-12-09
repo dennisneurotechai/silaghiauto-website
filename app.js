@@ -245,7 +245,7 @@
       if (document.getElementById("wizard")) {
         window.dispatchEvent(new CustomEvent("sa:pick-category", { detail: cat }));
       } else {
-        location.href = "/?cat=" + encodeURIComponent(cat) + "#contact";
+        location.href = "/inscriere/?cat=" + encodeURIComponent(cat);
       }
     });
   });
